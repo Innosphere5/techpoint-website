@@ -2,6 +2,14 @@
 
 export const certificateDatabase = {
 
+  925: {
+    name: "Gurjot Singh",
+    pdfPath: "/certificates/GURJOT SINGH.pdf",
+  },
+  924: {
+    name: "Jashandeep Singh",
+    pdfPath: "/certificates/JASHANDEEP SINGH.pdf",
+  },
   920: {
     name: "Prabhjot Kaur Nahar",
     pdfPath: "/certificates/PRABHJOT KAUR NAHAR.pdf",
