@@ -78,7 +78,26 @@ body {
 }
 
 .verified-glow {
-  box-shadow: 0 10px 30px -5px rgba(0, 91, 191, 0.12);
+  box-shadow: 0 9px 28px rgba(20, 60, 130, 0.16);
+}
+
+.hero-section {
+  position: relative;
+  background: #f9fbff url("/images/techpoint-hero-bg.webp") right bottom / cover no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    min-height: 516px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .hero-section {
+    background-size: auto 260px;
+    background-position: 70% bottom;
+    padding-bottom: 220px;
+  }
 }
 
 .bento-card {

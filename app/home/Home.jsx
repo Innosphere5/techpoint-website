@@ -96,18 +96,52 @@ const Home = () => {
   return (
     <>
       {/* 1. Hero Section */}
-      <section className="relative overflow-hidden py-8 sm:py-12 lg:py-16 px-gutter bg-gradient-to-b from-surface-container-lowest via-background to-surface-container-low/50">
+      <section className="hero-section overflow-x-clip pt-8 sm:pt-12 lg:pt-16 lg:pb-14 px-gutter">
         <div className="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
-          <ScrollReveal direction="up" delay={50}>
-            <HeroTextAnimation />
-          </ScrollReveal>
+          <div>
+            <ScrollReveal direction="up" delay={50}>
+              <HeroTextAnimation />
+            </ScrollReveal>
+
+            {/* Trusted Accreditation Logos */}
+            <div className="mt-6 pt-5 border-t border-slate-200/80 flex flex-col items-center lg:items-start gap-3">
+              <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-bold tracking-[0.14em] text-slate-500 uppercase">
+                <span className="material-symbols-outlined text-sm text-primary">verified_user</span>
+                Trusted &amp; Accredited Platform
+              </span>
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4">
+                <div className="flex items-center gap-2.5 bg-white border border-outline-variant/80 rounded-xl px-3.5 py-2 shadow-xs">
+                  <img
+                    src="/images/logo2.png"
+                    alt="ISO 9001:2015 Certified"
+                    className="h-9 sm:h-10 w-auto object-contain shrink-0"
+                  />
+                  <div className="flex flex-col leading-tight text-left">
+                    <span className="text-[11px] sm:text-xs font-bold text-slate-900">ISO 9001:2015</span>
+                    <span className="text-[10px] text-slate-500 font-medium">Certified Institution</span>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2.5 bg-white border border-outline-variant/80 rounded-xl px-3.5 py-2 shadow-xs">
+                  <img
+                    src="/images/msme-logo.jpg"
+                    alt="Ministry of MSME, Government of India"
+                    className="h-9 sm:h-10 w-auto object-contain shrink-0"
+                  />
+                  <div className="flex flex-col leading-tight text-left">
+                    <span className="text-[11px] sm:text-xs font-bold text-slate-900">MSME Registered</span>
+                    <span className="text-[10px] text-slate-500 font-medium">Govt. of India</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
 
           {/* Quick Verification Widget in Hero */}
           <ScrollReveal direction="up" delay={150}>
             <div className="relative group w-full max-w-2xl mx-auto lg:max-w-none">
-              <div className="absolute -inset-2 bg-primary-fixed/30 opacity-40 blur-2xl rounded-3xl group-hover:opacity-60 transition-opacity pointer-events-none"></div>
               <div
-                className="relative bg-white border border-outline-variant rounded-2xl p-4 sm:p-7 shadow-xl verified-glow overflow-hidden"
+                className="relative bg-white border border-outline-variant rounded-2xl p-4 sm:p-7 verified-glow overflow-hidden"
                 id="verify"
               >
                 <div className="flex items-center justify-between mb-6 border-b border-outline-variant/60 pb-3">
